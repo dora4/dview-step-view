@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+    <declare-styleable name="DoraStepView">
+
+        <!-- 总步骤数 -->
+        <attr
+            name="dview_sv_totalStep"
+            format="integer" />
+
+        <!-- 已完成步骤数 -->
+        <attr
+            name="dview_sv_currentStep"
+            format="integer" />
+
+        <!--
+            显示样式：
+            node = 节点 + 连线
+            box  = 矩形格子
+        -->
+        <attr name="dview_sv_style">
+            <enum
+                name="node"
+                value="0" />
+
+            <enum
+                name="box"
+                value="1" />
+        </attr>
+
+        <!-- 是否显示步骤数字 -->
+        <attr
+            name="dview_sv_showStepNumber"
+            format="boolean" />
+
+        <!-- 步骤之间的间距 -->
+        <attr
+            name="dview_sv_stepSpacing"
+            format="dimension" />
+
+        <!-- BOX 模式下矩形高度 -->
+        <attr
+            name="dview_sv_stepHeight"
+            format="dimension" />
+
+        <!-- 矩形圆角 -->
+        <attr
+            name="dview_sv_cornerRadius"
+            format="dimension" />
+
+        <!-- 已完成颜色 -->
+        <attr
+            name="dview_sv_progressColor"
+            format="color" />
+
+        <!-- 未完成颜色 -->
+        <attr
+            name="dview_sv_unProgressColor"
+            format="color" />
+
+        <!-- 已完成步骤数字颜色 -->
+        <attr
+            name="dview_sv_stepNumberProgressColor"
+            format="color" />
+
+        <!-- 未完成步骤数字颜色 -->
+        <attr
+            name="dview_sv_stepNumberUnProgressColor"
+            format="color" />
+
+        <!-- 数字文字大小 -->
+        <attr
+            name="dview_sv_stepNumberTextSize"
+            format="dimension" />
+
+        <!-- 数字是否加粗 -->
+        <attr
+            name="dview_sv_stepNumberBold"
+            format="boolean" />
+
+        <!-- NODE 模式节点半径 -->
+        <attr
+            name="dview_sv_nodeRadius"
+            format="dimension" />
+
+        <!-- NODE 模式连线宽度 -->
+        <attr
+            name="dview_sv_nodeLineWidth"
+            format="dimension" />
+
+        <!-- NODE 模式数字与节点之间的距离 -->
+        <attr
+            name="dview_sv_nodeNumberSpacing"
+            format="dimension" />
+
+    </declare-styleable>
+
+</resources>
